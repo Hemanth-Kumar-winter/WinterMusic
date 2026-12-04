@@ -37,8 +37,3 @@ Upload all three files to a static host such as GitHub Pages, Netlify or Cloudfl
 - To add songs to a playlist, choose the playlist in the **Choose a playlist** control above Your Tracks, choose a song, then click **Add selected song**. This works even while viewing a playlist, and the song list excludes tracks already in it.
 
 
-## Playlist update
-- Selecting a playlist no longer hides tracks from your main music library. Every uploaded song remains visible and playable.
-- Select a playlist to see which songs belong to it; use **Add to playlist** on any library track to add it, or **×** to remove it from that playlist.
-- Use **Edit** on a playlist to customize its name, mood/description, and accent color (purple, orange, blue, pink, or green).
-- The playlist selector above the track list also lets you choose any song from your complete library and add it to any playlist.

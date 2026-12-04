@@ -31,7 +31,7 @@ The four sample streams are demonstration audio from SoundHelix. Replace their U
 Upload all three files to a static host such as GitHub Pages, Netlify or Cloudflare Pages. No build step is required.
 
 
-## Personal frequencies and playlists
+## Personal frequencies and playlists 
 - Upload your own audio files with **Add your tracks**.
 - In **Choose your frequency**, use **＋ Frequency** beside any uploaded track to make a personal station. You can name it, play it, rename it, or remove it.
 - To add songs to a playlist, choose the playlist in the **Choose a playlist** control above Your Tracks, choose a song, then click **Add selected song**. This works even while viewing a playlist, and the song list excludes tracks already in it.

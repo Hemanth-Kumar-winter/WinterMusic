@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b12" />
+  <meta name="description" content="RadioBox — a little universe of sound. Tune in to handpicked music." />
+  <title>RadioBox — Tune Into Your World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="RadioBox home"><span class="brand-mark"><i></i><i></i><i></i></span><span>radio<span class="brand-light">box</span><sup>®</sup></span></a>
+      <div class="side-label">YOUR SPACE</div>
+      <nav class="main-nav">
+        <a class="nav-link active" href="#discover"><span class="nav-icon">◈</span> Discover</a>
+        <a class="nav-link" href="#myMusic"><span class="nav-icon">▤</span> Your library</a>
+      </nav>
+      <div class="side-label station-label">QUICK TUNE</div>
+      <div class="quick-stations" id="quickStations">
+        <button class="quick-station" data-track="0"><span class="station-dot purple"></span> The Chill Room <span>↗</span></button>
+        <button class="quick-station" data-track="1"><span class="station-dot orange"></span> After Hours <span>↗</span></button>
+        <button class="quick-station" data-track="2"><span class="station-dot blue"></span> Focus Flow <span>↗</span></button>
+        <button class="quick-station" data-track="3"><span class="station-dot pink"></span> Golden Era <span>↗</span></button>
+      </div>
+      <div class="quick-customizer">
+        <button class="quick-customizer-toggle" id="quickTuneToggle" type="button" aria-expanded="false">＋ Customize Quick Tune</button>
+        <div class="quick-customizer-form" id="quickTuneForm" hidden>
+          <label for="quickTuneName">Shortcut name</label>
+          <input id="quickTuneName" maxlength="24" placeholder="e.g. Midnight thoughts">
+          <label for="quickTuneTarget">Play</label>
+          <select id="quickTuneTarget"></select>
+          <button id="addQuickTune" type="button">Add shortcut</button>
+          <p>Pin a station or one of your playlists here.</p>
+        </div>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="signal-card"><div class="signal-top"><span class="live-dot"></span> BROADCASTING LIVE</div><p>Your soundtrack.<br><b>Your frequency.</b></p><span class="signal-wave">〰〰〰〰〰</span></div>
+        <div class="sidebar-foot"><span>RADIOBOX 1.0</span><span>MADE FOR THE MOMENT</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="discover">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>YOUR SPACE</span><b>/</b><strong>DISCOVER</strong></div>
+        <div class="top-actions"><span class="online-status"><i></i> ALL SYSTEMS SOUND</span><button class="settings-trigger" id="settingsOpen" type="button">⚙ Customize</button><div class="avatar">RB</div></div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR DAILY FREQUENCY</div>
+          <h1>Find your<br><em>own rhythm.</em></h1>
+          <p>Good music. Zero noise. Just press play<br class="desktop-break"> and let the world fade out.</p>
+          <a href="#stations" class="explore-link">EXPLORE STATIONS <span>↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Abstract colorful album artwork">
+          <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+          <div class="art-disc"><div class="disc-center"><span>RB</span></div></div>
+          <div class="art-caption"><span>VOL. 001</span><span>THE SOUND OF NOW</span></div>
+          <div class="art-sticker">TURN<br>IT UP <b>↗</b></div>
+        </div>
+        <div class="hero-index"><span>01</span><span class="index-line"></span><span>04</span></div>
+      </section>
+
+      <section class="stations-section" id="stations">
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> HANDPICKED FOR YOU</div><h2>Choose your <em>frequency.</em></h2></div><div class="frequency-actions"><label class="upload-button frequency-upload" for="musicUpload">＋ Add your tracks</label><span class="section-count" id="frequencyCount">04 CHANNELS <span>✳</span></span></div></div>
+        <div class="station-grid" id="stationGrid">
+          <button class="station-card selected" data-track="0">
+            <div class="cover cover-chill"><span class="cover-number">01 / RB</span><div class="cover-graphic"><div class="sun"></div><div class="horizon"></div></div><span class="cover-tag">SLOW DOWN</span></div>
+            <div class="card-meta"><div><h3>The Chill Room</h3><p>Soft sounds · Easy listening</p></div><span class="card-arrow">↗</span></div>
+          </button>
+          <button class="station-card" data-track="1">
+            <div class="cover cover-night"><span class="cover-number">02 / RB</span><div class="night-moon"></div><div class="night-stars">✦　·　✧</div><span class="cover-tag">AFTER DARK</span></div>
+            <div class="card-meta"><div><h3>After Hours</h3><p>Late night · Deep mood</p></div><span class="card-arrow">↗</span></div>
+          </button>
+          <button class="station-card" data-track="2">
+            <div class="cover cover-focus"><span class="cover-number">03 / RB</span><div class="focus-shapes"><i></i><i></i><i></i></div><span class="cover-tag">LOCK IN</span></div>
+            <div class="card-meta"><div><h3>Focus Flow</h3><p>Ambient · Stay in the zone</p></div><span class="card-arrow">↗</span></div>
+          </button>
+          <button class="station-card" data-track="3">
+            <div class="cover cover-golden"><span class="cover-number">04 / RB</span><div class="golden-rings"></div><span class="cover-tag">TIMELESS</span></div>
+            <div class="card-meta"><div><h3>Golden Era</h3><p>Classics · Feel-good</p></div><span class="card-arrow">↗</span></div>
+          </button>
+        </div>
+      </section>
+
+
+      <section class="library-workspace" id="myMusic">
+        <div class="section-heading library-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR COLLECTION</div><h2>Your music, <em>your moods.</em></h2></div>
+          <label class="upload-button" for="musicUpload">＋ Add music</label>
+          <input id="musicUpload" class="visually-hidden" type="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac" multiple>
+        </div>
+        <div class="library-tools">
+          <div class="library-search"><input id="librarySearch" type="search" placeholder="Search your music…" aria-label="Search your music"><span>⌕</span></div>
+          <div class="playlist-create">
+            <input id="playlistName" type="text" maxlength="40" placeholder="Playlist name (e.g. Rainy evenings)" aria-label="Playlist name">
+            <select id="playlistMood" aria-label="Playlist mood">
+              <option value="Chill">Chill</option><option value="Melancholic">Melancholic</option><option value="Focus">Focus</option>
+              <option value="Happy">Happy</option><option value="Energetic">Energetic</option><option value="Romantic">Romantic</option>
+              <option value="Late Night">Late Night</option><option value="Nostalgic">Nostalgic</option><option value="Custom">Custom</option>
+            </select>
+            <button id="createPlaylistBtn" class="small-action">Create playlist</button>
+          </div>
+          <p class="library-hint">Add audio files from your device, turn your favourites into personal frequencies, and build playlists. Your music stays in this browser.</p>
+        </div>
+        <div class="library-columns">
+          <div class="library-pane">
+            <div class="pane-title"><h3>YOUR PLAYLISTS</h3><span id="playlistCount">0 PLAYLISTS</span></div>
+            <div id="playlistList" class="playlist-list"><p class="empty-state">Your playlists will appear here.</p></div>
+          </div>
+          <div class="library-pane">
+            <div class="pane-title track-pane-title"><h3>YOUR TRACKS</h3><span id="trackCount">0 TRACKS</span></div>
+            <div class="playlist-add-row"><select id="playlistTargetSelect" aria-label="Choose playlist to add songs to"><option value="">Choose a playlist…</option></select><button id="addSelectedTrackBtn" class="small-action" type="button">Add selected song</button></div>
+            <div id="trackList" class="track-list"><p class="empty-state">Upload music to start building your library.</p></div>
+          </div>
+          <div class="library-pane queue-pane">
+            <div class="pane-title"><h3>UP NEXT</h3><span id="queueCount">0 IN QUEUE</span></div>
+            <div id="queueList" class="track-list"><p class="empty-state">Your queue is empty.</p></div>
+            <button id="clearQueueBtn" class="text-action">Clear queue</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="bottom-row" id="library">
+        <div class="quote-panel"><span class="quote-mark">“</span><p>Music is the shortcut<br>to <em>somewhere else.</em></p><span class="quote-credit">A LITTLE REMINDER FROM RADIOBOX</span></div>
+        <div class="now-playing-panel"><div class="panel-heading"><span>NOW ON AIR</span><span class="equalizer"><i></i><i></i><i></i><i></i></span></div><div class="on-air-info"><div class="mini-cover" id="miniCover"><span>RB</span></div><div><h3 id="nowTitle">The Chill Room</h3><p id="nowSubtitle">Soft sounds · Easy listening</p></div><span class="on-air-live"><i></i> ON AIR</span></div><div class="on-air-note">The next track is only a feeling away.</div></div>
+      </section>
+      <footer><span>© 2026 RADIOBOX STUDIO</span><span>MADE WITH <b>♥</b> & A LITTLE TOO MUCH VOLUME</span><span>STAY TUNED ↗</span></footer>
+    </main>
+  </div>
+
+  <div class="player-bar">
+    <div class="player-track"><div class="player-thumb" id="playerThumb"><span>RB</span></div><div class="player-track-text"><strong id="playerTitle">The Chill Room</strong><span id="playerArtist">RadioBox Selects</span></div><button class="like-button" id="likeButton" aria-label="Add to favourites">♡</button></div>
+    <div class="player-center">
+      <div class="controls"><button class="control-btn" id="shuffleBtn" aria-label="Toggle shuffle" title="Shuffle">⤨</button><button class="control-btn" id="previousBtn" aria-label="Previous track">↶</button><button class="play-button" id="playButton" aria-label="Play"><span id="playIcon">▶</span></button><button class="control-btn" id="nextBtn" aria-label="Next track">↷</button><button class="control-btn" id="repeatBtn" aria-label="Toggle repeat" title="Repeat off">↻</button></div>
+      <div class="timeline"><span id="currentTime">0:00</span><input type="range" id="seekBar" min="0" max="100" value="0" aria-label="Seek audio"><span id="duration">0:00</span></div>
+    </div>
+    <div class="player-volume"><span>♫</span><input type="range" id="volumeBar" min="0" max="1" step="0.01" value="0.75" aria-label="Volume"><span class="volume-value">75%</span></div>
+  </div>
+
+  <dialog class="settings-dialog" id="settingsDialog" aria-labelledby="settingsTitle">
+    <form method="dialog" class="settings-head"><div><span class="eyebrow">MAKE IT YOURS</span><h2 id="settingsTitle">Player studio</h2></div><button class="settings-close" aria-label="Close settings">×</button></form>
+    <div class="settings-grid">
+      <label>Accent color <input id="accentPicker" type="color" value="#a58bff"></label>
+      <label>Background mood <select id="themeSelect"><option value="midnight">Midnight</option><option value="darker">Pitch black</option><option value="violet">Deep violet</option><option value="light">Soft light</option></select></label>
+      <label>Interface scale <select id="scaleSelect"><option value="compact">Compact</option><option value="comfortable" selected>Comfortable</option><option value="spacious">Spacious</option></select></label>
+      <label class="setting-check"><input id="motionToggle" type="checkbox" checked> Animated atmosphere</label>
+      <label class="setting-check"><input id="rememberVolume" type="checkbox" checked> Remember volume</label>
+    </div>
+    <p class="settings-note">Appearance preferences are saved in this browser. Uploaded music stays on this device.</p>
+    <button type="button" class="reset-settings" id="resetSettings">Reset appearance</button>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="mainAudio" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
